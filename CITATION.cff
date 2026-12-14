@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "dsopt: Decentralized Sparse Regression Without Data Sharing"
+authors:
+  - family-names: Sharma
+    given-names: Simon
+    affiliation: "Westcliff University / King's College Nepal"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/simonsharma123/decentralized-sparse-admm"
+keywords:
+  - decentralized optimization
+  - ADMM
+  - proximal gradient
+  - sparsity
+  - federated learning

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsopt"
+version = "1.0.0"
+description = "Decentralized sparse regression without data sharing (consensus ADMM, from scratch in NumPy)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Simon Sharma"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["dsopt"]

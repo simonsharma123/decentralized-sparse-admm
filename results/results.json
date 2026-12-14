@@ -1,0 +1,281 @@
+{
+ "data": {
+  "rows_clean": 24560,
+  "features": 44,
+  "train_rows": [
+   14825,
+   2344,
+   1843,
+   639
+  ],
+  "test_rows": 4909
+ },
+ "L": 3.965686559007083,
+ "mu": 0.05123986275816479,
+ "convergence": {
+  "GA": {
+   "iters_to_tol": null,
+   "final_gap": 0.0003364271817337399,
+   "rate": 0.9804765809083261,
+   "runtime_s": 1.0034564739999965,
+   "ms_per_iter": 2.5086411849999912,
+   "test_rmse": 0.33288189218423786,
+   "test_r2": 0.860420095704624,
+   "nonzero": 43,
+   "dist_to_opt": 0.0010019782733363403
+  },
+  "Prox-GD (1/L)": {
+   "iters_to_tol": 165,
+   "final_gap": 1.9430235717403576e-08,
+   "rate": 0.9636213354044677,
+   "runtime_s": 0.005687434000002156,
+   "ms_per_iter": 0.01421858500000539,
+   "test_rmse": 0.33306280330904875,
+   "test_r2": 0.8602683396625885,
+   "nonzero": 38,
+   "dist_to_opt": 1.3366665298551297e-05
+  },
+  "FISTA": {
+   "iters_to_tol": 35,
+   "final_gap": 1e-16,
+   "rate": 0.7950148659758716,
+   "runtime_s": 0.005998810000001242,
+   "ms_per_iter": 0.014997025000003106,
+   "test_rmse": 0.33306494453734675,
+   "test_r2": 0.8602665430143648,
+   "nonzero": 38,
+   "dist_to_opt": 0.0
+  },
+  "Prox-DGD": {
+   "iters_to_tol": null,
+   "final_gap": 0.0021159103165167095,
+   "rate": 0.9938327954044432,
+   "runtime_s": 0.01792094900000052,
+   "ms_per_iter": 0.0448023725000013,
+   "test_rmse": 0.3340096438220084,
+   "test_r2": 0.8594727440339633,
+   "nonzero": 43,
+   "dist_to_opt": 0.0017452901675695871,
+   "consensus_final": 0.01564086749892376
+  },
+  "D-ADMM": {
+   "iters_to_tol": 79,
+   "final_gap": 1.0658653057839676e-12,
+   "rate": 0.9199343986916008,
+   "runtime_s": 0.6467577299999974,
+   "ms_per_iter": 1.6168943249999932,
+   "test_rmse": 0.3330649142293682,
+   "test_r2": 0.8602665684450712,
+   "nonzero": 38,
+   "dist_to_opt": 1.1135263664780042e-07,
+   "consensus_final": 7.477253249077664e-11
+  }
+ },
+ "theory": {
+  "ista_rate": 0.9870791949903892,
+  "fista_rate": 0.8863302810348739
+ },
+ "comm": {
+  "KB_per_iter": 2.75,
+  "edges": 8,
+  "raw_data_KB": 6755.03125
+ },
+ "optimum": {
+  "F": 0.06887689945901862,
+  "ref_time_s": 0.04786192999999628,
+  "rmse": 0.33306494453734675,
+  "r2": 0.8602665430143648,
+  "nonzero": 38
+ },
+ "local_only": {
+  "Dubai": {
+   "test_rmse": 0.4409905592242037,
+   "test_r2": 0.7550366358775594
+  },
+  "Abu Dhabi": {
+   "test_rmse": 0.6323060555094019,
+   "test_r2": 0.49638664846884784
+  },
+  "Sharjah": {
+   "test_rmse": 0.8105210201142948,
+   "test_r2": 0.172494063518694
+  },
+  "Ajman+UAQ": {
+   "test_rmse": 1.309053243465166,
+   "test_r2": -1.1585254597561652
+  }
+ },
+ "kernels_ms": {
+  "500": {
+   "loops": 9.075225000003684,
+   "numpy": 0.007518500002134942,
+   "gram": 0.0011010000022793065
+  },
+  "2000": {
+   "loops": 35.10245799999723,
+   "numpy": 0.025820000001175458,
+   "gram": 0.0010640000027706265
+  },
+  "14825": {
+   "numpy": 0.519313000001631,
+   "gram": 0.0009520000006091323
+  }
+ },
+ "scalability": {
+  "2": {
+   "iters": 39,
+   "runtime_s": 0.4342179779999995,
+   "ms_per_iter": 0.7236966299999992,
+   "KB_per_iter": 0.6875,
+   "KB_total": 26.8125,
+   "rows_per_node": 9825,
+   "test_rmse": 0.33306491430624807
+  },
+  "4": {
+   "iters": 76,
+   "runtime_s": 0.8363999589999978,
+   "ms_per_iter": 1.393999931666663,
+   "KB_per_iter": 2.75,
+   "KB_total": 209.0,
+   "rows_per_node": 4912,
+   "test_rmse": 0.3330649143062372
+  },
+  "8": {
+   "iters": 153,
+   "runtime_s": 1.8008436040000007,
+   "ms_per_iter": 3.0014060066666675,
+   "KB_per_iter": 5.5,
+   "KB_total": 841.5,
+   "rows_per_node": 2456,
+   "test_rmse": 0.3330649089474824
+  },
+  "16": {
+   "iters": 361,
+   "runtime_s": 3.182860504000004,
+   "ms_per_iter": 5.304767506666674,
+   "KB_per_iter": 11.0,
+   "KB_total": 3971.0,
+   "rows_per_node": 1228,
+   "test_rmse": 0.33306060821036537
+  }
+ },
+ "c_sweep": {
+  "0.05": 97,
+  "0.1": 79,
+  "0.2": 138,
+  "0.5": 337
+ },
+ "saddle": {
+  "GD": {
+   "final_loss": 0.5,
+   "escape_iter": null,
+   "kicks": 0,
+   "time_s": 3.370942247000002
+  },
+  "Adam": {
+   "final_loss": 0.5,
+   "escape_iter": null,
+   "kicks": 0,
+   "time_s": 3.2055571990000047
+  },
+  "PerturbedAdam": {
+   "final_loss": 0.057789247991239225,
+   "escape_iter": 7,
+   "kicks": 1,
+   "time_s": 2.885330326000009
+  }
+ },
+ "step_sizes": {
+  "0.5": 0.0011942751504561437,
+  "1.0": 2.7461341287447786e-05,
+  "1.9": 3.6400744853059826e-08,
+  "2.1": "diverged"
+ },
+ "lambda_sweep": [
+  {
+   "lam1": 0.0001,
+   "nonzero": 43,
+   "rmse": 0.33145469768976943,
+   "r2": 0.86161439695758
+  },
+  {
+   "lam1": 0.001,
+   "nonzero": 43,
+   "rmse": 0.33138413010295237,
+   "r2": 0.8616733160108954
+  },
+  {
+   "lam1": 0.005,
+   "nonzero": 38,
+   "rmse": 0.33306494453734675,
+   "r2": 0.8602665430143648
+  },
+  {
+   "lam1": 0.01,
+   "nonzero": 33,
+   "rmse": 0.33777059632623146,
+   "r2": 0.8562902497848754
+  },
+  {
+   "lam1": 0.03,
+   "nonzero": 25,
+   "rmse": 0.37015028747426604,
+   "r2": 0.8274167133506488
+  },
+  {
+   "lam1": 0.1,
+   "nonzero": 6,
+   "rmse": 0.48636157992132545,
+   "r2": 0.7020378670448972
+  }
+ ],
+ "top_coefficients": [
+  {
+   "feature": "log_area",
+   "weight": 0.6666105802625919
+  },
+  {
+   "feature": "emirate_Ajman",
+   "weight": -0.20946041204010446
+  },
+  {
+   "feature": "emirate_Sharjah",
+   "weight": -0.15051075086696838
+  },
+  {
+   "feature": "comm_Downtown Dubai",
+   "weight": 0.13942053619105604
+  },
+  {
+   "feature": "beds",
+   "weight": 0.12542132340385637
+  },
+  {
+   "feature": "comm_Dubai Harbour",
+   "weight": 0.1197492469614465
+  },
+  {
+   "feature": "comm_Palm Jumeirah",
+   "weight": 0.11519608056733982
+  },
+  {
+   "feature": "emirate_Abu Dhabi",
+   "weight": -0.1011635758806468
+  },
+  {
+   "feature": "comm_Saadiyat Island",
+   "weight": 0.07421990992001423
+  },
+  {
+   "feature": "comm_Business Bay",
+   "weight": 0.07133430589903925
+  }
+ ],
+ "zero_coefficients": [
+  "baths",
+  "type_Residential Building",
+  "type_Villa",
+  "type_Villa Compound",
+  "comm_Jumeirah Lake Towers (JLT)"
+ ]
+}
